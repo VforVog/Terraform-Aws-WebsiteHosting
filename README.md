@@ -7,7 +7,7 @@ This project demonstrates using **Terraform** and **AWS Cloud** to set up **a fu
 - Configure the bucket to **host a static website**  
 - Upload website files (HTML, CSS, images)  
 - Enable **public access** for the bucket   
-- Retrieve the **website endpoint** to access the site  
+- Retrieve the **website endpoint** to access the site   
 
  
 ## Features & Steps
